@@ -41,7 +41,7 @@ freeze until resolved. Cancellation is only possible before funding
 ## Stack
 
 Next.js (App Router) + React TSX, strict TypeScript end to end:
-typed API route handlers, `mysql2/promise`, Argon2id, zod, lucide icons.
+typed API route handlers, `mysql2/promise`, Argon2id, lucide icons.
 No PHP, no Composer, no CDN dependencies. MySQL/MariaDB schema, WebCrypto
 formats, TON and Telegram contracts are preserved from the original
 PHP build — existing data keeps working. See
