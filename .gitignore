@@ -1,7 +1,12 @@
 .env
-vendor/
+.env*.local
+node_modules/
+.next/
+out/
 *.bak
 *.log
 *.sql.bak
 uploads/
 .DS_Store
+next-env.d.ts
+tsconfig.tsbuildinfo
